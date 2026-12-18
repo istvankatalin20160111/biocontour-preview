@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-R7MoDIPOwqAEh24dxQC3CFsPRLUMfga4WNzGV7izVmI='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-zZmpwpuTNtMzLGe9LvKf5PwE7wjWZzTlw6qkEbem6VY='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioContour · Bőrfeszesítés mesterfokon</title>
 <meta name="robots" content="noindex,nofollow">
@@ -868,7 +868,7 @@ dialog[data-mode=zoom]{width:min(100%,850px)}
 .oldcopy summary{font-weight:600;line-height:1.5;gap:15px;cursor:pointer;color:var(--ink)}
 .oldcopy summary svg{flex-shrink:0}
 .oldcopy .copyBody{padding:1.7em 0 1em;margin-top:1.8em;border-top:1px solid var(--rule)}
-.formula,.ingredient-entry{display:flow-root;margin:0 0 1.4rem}
+.productFacts,.ingredient-entry{display:flow-root;margin:0 0 1.4rem}
 .ingredient-entry+.ingredient-entry{padding:1.2rem 0 0;border-top:1px solid var(--rule)}
 .ingredient-entry>strong:first-child{font:400 1.8rem var(--serif)}
 .formula-image{display:block;float:left;margin:6px 21px 10px 0;width:clamp(90px,9vw,135px);height:auto;max-width:39%;border-radius:3px}
@@ -1571,7 +1571,7 @@ function richProduct(k){
  if(!(extra||first||ratings))return '';
  return `<section class="richProduct" id="leiras"><aside>${label(p.name)}<h2>Részletes <em>leírás</em></h2>${jump(url(k),'Vissza a termékhez')}</aside>
  <div class="oldcopy">${markup(extra)}${first?'<div class="copyBody">'+markup(first[1])+'</div>':''}
- ${tabs.map(([t,h])=>fold(({INCI:'INCI – összetevőlista',FONTOS:'Fontos tudnivalók'})[t]||t,'<div class="formula">'+markup(h)+'</div>')).join('')}${ratings}</div></section>`;
+ ${tabs.map(([t,h])=>fold(({INCI:'INCI – összetevőlista',FONTOS:'Fontos tudnivalók'})[t]||t,'<div class="productFacts">'+markup(h)+'</div>')).join('')}${ratings}</div></section>`;
 }
 const oldpic=(n,alt='',cls='')=>`<img class="${cls}" src="${img(n)}" loading="lazy" alt="${alt}">`;
 const outside=(dest,t)=>`<a class="line" href="${dest}" rel="noopener noreferrer" target="_blank">${t} ↗</a>`;
