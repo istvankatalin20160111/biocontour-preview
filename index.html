@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-nmj5BWC87zbd+d2k+2EVy/hxqsgZQA3aMni93NWXk9Q='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-R7MoDIPOwqAEh24dxQC3CFsPRLUMfga4WNzGV7izVmI='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioContour · Bőrfeszesítés mesterfokon</title>
 <meta name="robots" content="noindex,nofollow">
@@ -836,8 +836,14 @@ dialog[data-mode=zoom]{width:min(100%,850px)}
 .photo:has(.setcover){aspect-ratio:1;background:#f8f2e7}
 .shelf:has(.setcover):after{display:none}
 .shelf>.setcover,.thumb .setcover,.enlarge>.setcover,.mini>.setcover{position:absolute;inset:0}
-.photo:has(.setcover) .heart{background:#fffcf0f2;border-radius:50%;right:7px;top:7px;box-shadow:0 2px 6px #331e130f}
-.gallery .shelf:has(.setcover) svg{inset:10px 10px auto auto;box-sizing:content-box;padding:9px;background:#fffcf0f2;border-radius:50%}
+.photo:has(.setcover){overflow:visible}
+.photo:has(.setcover) .heart{top:calc(100% + 13px);right:-5px;width:40px;height:40px}
+.photo:has(.setcover)+.caption h3{padding-right:36px}
+.gallery:has(.zoomDetail) .shelf svg{display:none}
+.gallery:has(.zoomDetail) .thumb{padding:0 6px;bottom:12px;align-items:center}
+.gallery:has(.zoomDetail) .thumb button{min-width:0;height:auto;aspect-ratio:1}
+.gallery:has(.zoomDetail) .thumb .zoomDetail{color:var(--ink);border:0;background:#fffbf5;border-radius:50%;display:grid;place-items:center;max-width:42px}
+.gallery:has(.zoomDetail) .thumb .zoomDetail:hover{background:#fff}
 .byprod .setcover{width:53px;height:53px;flex-shrink:0}
 .gallery:has(.setcover){height:auto;aspect-ratio:1/1.17}
 .jumpDesc{margin:0 0 25px;align-self:start}
@@ -924,7 +930,10 @@ dialog[data-mode=zoom]{width:min(100%,850px)}
 }
 @media(max-width:720px){
  .gallery:has(.setcover){aspect-ratio:auto;height:min(calc(100vw - var(--pad) * 2 + 60px),520px)}
- .photo:has(.setcover) .heart{top:4px;right:4px;width:30px;height:30px}
+ .photo:has(.setcover) .heart{top:calc(100% + 8px);right:-6px;width:32px;height:32px}
+ .photo:has(.setcover)+.caption h3{padding-right:23px}
+ .gallery:has(.zoomDetail) .thumb{bottom:4px;height:52px}
+ .gallery:has(.zoomDetail) .thumb .zoomDetail{max-width:36px}
  .photo:has(.setcover) .heart svg{width:16px}
  .oldcopy{font-size:.96rem;line-height:1.75}
  .jumpDesc{order:-2;margin-bottom:8px}
@@ -941,7 +950,7 @@ dialog[data-mode=zoom]{width:min(100%,850px)}
  .babyItems{grid-template-columns:minmax(0,1fr);gap:14px}
  .babyItems a{display:grid;grid-template-columns:39% 1fr;align-items:center;column-gap:18px;text-align:left}
  .babyItems a>div{grid-row:span 2}
- .babyItems h3{align-self:end;margin:0 0 8px;font-size:1.44rem}
+ .babyItems h3{align-self:end;margin:0 0 8px;font-size:1.44rem;hyphens:manual}
  .babyItems p{align-self:start;margin:0;font-size:.8rem}
  .nursery .spread .line{margin-right:18px}
  .nursery h2{font-size:2.22rem}
@@ -1080,7 +1089,7 @@ function pdp(k){
  if(p.id===5761)photos.push(11);
  return `<div class="crumb"><a href="#webshop">Webshop</a> / <a href="${category(p.cat)}">${shelves[p.cat]}</a> / ${p.name}</div>
  <div class="product"><div class="gallery ${photos.length===1?'single':''}"><button class="shelf" id="zoom" aria-label="Nagyítás">${gallery(k,0)}${ic('zoom',25)}</button>
- ${photos.length>1?`<div class="thumb">${photos.map((i,j)=>`<button data-photo="${i}" aria-label="${j+1}. kép" aria-pressed="${!i}">${gallery(k,i)}</button>`).join('')}</div>`:''}</div>
+ ${photos.length>1?`<div class="thumb">${photos.map((i,j)=>`<button data-photo="${i}" aria-label="${j+1}. kép" aria-pressed="${!i}">${gallery(k,i)}</button>`).join('')}${set||p.id===5761?`<button class="zoomDetail" data-panel="zoom" aria-label="Kiválasztott kép nagyítása">${ic('zoom',21)}</button>`:''}</div>`:''}</div>
  <div class="info">${label(clearance(k)?'Készletkiárusítás':face?'ProBTX '+p.complex:shelves[p.cat])}<h1>${p.name}</h1>
  <div class="muted">${p.type} · ${amount(k)}</div>
  <div class="oldcopy leadcopy">${markup(p.lead.slice(0,splitLead(p)))}</div>
