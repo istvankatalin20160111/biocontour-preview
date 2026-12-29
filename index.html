@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-XZwiZ5FXW9PzBZnWQdgeEq4fs87/b3gMtRIse0V7eCY='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-F/wPfHTlbaTfNjQqTl8K6kPQMpemHG2EjXc09kWnhaU='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioContour · Bőrfeszesítés mesterfokon</title>
 <meta name="robots" content="noindex,nofollow">
@@ -1618,6 +1618,229 @@ dialog[data-mode=zoom]{width:min(100%,850px)}
   @keyframes proAppear{0%{scale:.82;opacity:.5}100%{scale:1;opacity:1}}
  }
 }
+
+/* Three collections • champagne, bronze and ivory */
+:root{--nav:clamp(72px,5.75vw,94px);--coffee:#342319;--brass:#8d5b19}
+.onlyRead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+body:not(.cinema) #top{background:#fffcf6f7;padding:0 3.8vw;display:flex;align-items:center;gap:2.3vw;height:var(--nav);color:var(--coffee)}
+body:not(.cinema) #top .brand{position:static;transform:none;order:-1;flex-shrink:0}
+body:not(.cinema) #top .brand img{display:block;width:clamp(154px,13vw,230px)}
+#top .families,#top .browse,#top .tools{display:flex;align-items:center}
+body:not(.cinema) #top .browse{gap:1.55vw}
+body:not(.cinema) #top .browse a,body:not(.cinema) #top .families a{display:block;white-space:nowrap}
+#top nav.families{justify-content:center;flex:1;gap:clamp(16px,2.1vw,44px)}
+body:not(.cinema) #top nav{font-size:clamp(.78rem,1.02vw,1.05rem);font-weight:500;letter-spacing:-.018em}
+body:not(.cinema) #top .tools{gap:1.25vw}
+body:not(.cinema) #top .menuToggle span{display:none}
+body.cinema #top .families{display:none}
+body.cinema #top .browse a{display:none}
+#opening{padding-top:var(--nav);background:#fffaf2;color:var(--coffee)}
+.showcase{--fade:#f9edda;position:relative;isolation:isolate;height:clamp(378px,60svh,51vw);overflow:hidden;background:var(--fade);touch-action:pan-y pinch-zoom}
+.vignette{position:absolute;inset:0;display:grid;align-items:center;pointer-events:none;opacity:0;transition:opacity 1s ease}
+.vignette.testapolas{--fade:#f6e2ce}
+.vignette.hajapolas{--fade:#f5ebdb}
+.vignette.chosen{opacity:1;pointer-events:auto;z-index:1}
+.visual{position:absolute;inset:0;display:block;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 9% 25%,#fffaf1 0%,transparent 57%),var(--fade);container-type:size}
+.canvasArt,.sceneThumb,.careShot{container-type:size;isolation:isolate;display:block;overflow:hidden}
+.canvasArt{position:absolute;inset:0 0 0 34%;mask-image:linear-gradient(to right,transparent 0%,#000 46%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 46%)}
+.arcapolas .canvasArt{left:10%;mask-image:linear-gradient(to right,transparent 4%,#000 56%);-webkit-mask-image:linear-gradient(to right,transparent 4%,#000 56%)}
+.faceArt{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 45%}
+.canvasArt .faceArt{object-position:80% 42%}
+.canvasArt .ritualArt,.sceneThumb .ritualArt,.careShot .ritualArt{display:block}
+.canvasArt .ritualArt{top:52%}
+.hajapolas .canvasArt .ritualArt{top:78%}
+.hajapolas .canvasArt{left:38%}
+.sceneText{position:relative;width:49%;margin:0 0 3.1svh 6.2%;pointer-events:none}
+.sceneText .kicker{color:#80521c;letter-spacing:.23em;font-size:clamp(.68rem,.82vw,.97rem);margin-bottom:1.1vw}
+.campaignTitle{font:400 min(4.65vw,8.35svh)/1.07 var(--serif);letter-spacing:-.048em}
+.campaignTitle em,.careFeature em,.origin em,.miniShop h2 em{color:var(--brass);font-size:1.045em}
+.sceneText p{max-width:31em;width:85%;font-size:clamp(.88rem,1.13vw,1.3rem);color:#4b372a;line-height:1.66;margin:clamp(12px,1.9svh,23px) 0 clamp(16px,3svh,35px);text-wrap:balance}
+.viewLine{background:#402b1d;display:inline-flex;align-items:center;justify-content:center;color:#fffaf0;gap:25px;padding:0 1.65em;min-height:clamp(44px,5.9svh,60px);font-size:clamp(.8rem,1vw,1.05rem);font-weight:500;transition:background .3s}
+.viewLine:hover{background:#7c511f;color:white}.viewLine svg,.thumbText svg{transition:translate .35s}.viewLine:hover svg,.panelArt:hover svg{translate:4px 0}
+.chosen .sceneText a{pointer-events:auto}
+.showControls{position:absolute;left:5.5%;bottom:clamp(8px,2svh,25px);display:flex;align-items:center;gap:7px;z-index:2;font:500 .72rem/1 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:.1em}
+.showControls button{width:37px;height:38px;display:grid;place-items:center;color:#4f351e}
+.showControls [data-dir="-1"]{transform:rotate(90deg)}
+.showControls [data-dir="1"]{transform:rotate(-90deg)}
+.showControls button:hover{color:#ab762e}
+.showControls button[data-audio]{font-size:0;display:flex;gap:0;justify-content:center;align-items:center;padding:0;min-width:0;background:none}
+.showControls #hold{border-left:1px solid #61381442;height:22px;padding-left:9px}
+.showTrack{height:2px;width:clamp(68px,7vw,125px);background:#b895604a;margin:0 4px}
+.showTrack i{display:block;width:100%;height:100%;background:#996526;transform-origin:left;transform:scaleX(0)}
+.miniJar,.flacon{display:block;position:absolute;z-index:2;filter:drop-shadow(3px 14px 12px #4e291644);width:min(21cqw,42cqh);aspect-ratio:840/548;left:54%;top:61%;translate:-50% -50%;rotate:-5deg}
+.flacon{width:auto;height:91%;aspect-ratio:1;top:51%;left:55%;rotate:8deg}
+.flacon img{display:block;width:100%;height:100%;clip-path:polygon(45.9% 7.8%,46.7% 7.35%,56.2% 7.35%,56.7% 8%,56.7% 22%,58.4% 24%,58.4% 32.7%,61.3% 33.3%,62.4% 34.6%,62.4% 91.3%,61.4% 92.4%,58% 93%,43% 93%,40.4% 92%,40.2% 34.6%,41% 33.5%,44.1% 32.6%,44.1% 24%,45.9% 22%)}
+.hajapolas .flacon{height:111%;top:48%;rotate:-8deg}
+.hajapolas .flacon img{clip-path:polygon(44.2% 19%,55.8% 19%,55.8% 27.5%,60.3% 28.1%,61.3% 29%,61.3% 81.7%,60% 82.4%,56% 83%,44% 83%,40% 82.6%,38.7% 81.5%,38.7% 29.4%,39.7% 28.1%,44.2% 27.5%)}
+.threads{display:block;width:100%;height:100%;position:absolute;inset:0;pointer-events:none;opacity:.7;mask-image:linear-gradient(90deg,transparent 31%,black 58%);-webkit-mask-image:linear-gradient(90deg,transparent 31%,black 58%)}
+.threads path{stroke-dasharray:370 1100;stroke-linecap:round;animation:goldenStrands 6s var(--delay) ease-in-out infinite}
+.arcapolas .threads{opacity:.34}
+@keyframes goldenStrands{0%{stroke-dashoffset:480;opacity:0}33%,58%{opacity:.88}100%{stroke-dashoffset:-1250;opacity:0}}
+@keyframes driftCam{from{scale:1.075}to{scale:1}}
+@keyframes driftPack{from{transform:translateY(4%) rotate(-4deg)}to{transform:translateY(-3%) rotate(2deg)}}
+@keyframes appearType{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.chosen .canvasArt :is(.ritualArt,.faceArt){animation:driftCam 8.6s ease-out both}
+.chosen :is(.miniJar,.flacon){animation:driftPack 6s ease-in-out infinite alternate}
+.chosen .sceneText{animation:appearType .85s both}
+#opening.freeze .chosen :is(.miniJar,.flacon,.ritualArt,.faceArt),#opening.freeze .threads path,.vignette:not(.chosen) .threads path{animation-play-state:paused}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1vw;padding:1.15vw 2.8vw;background:var(--cream)}
+.panelArt{display:flex;position:relative;isolation:isolate;overflow:hidden;align-items:center;height:clamp(125px,24svh,22vw);background:#cdab81}
+.sceneThumb{position:absolute;inset:0;z-index:-1;transition:transform 1.3s}
+.panelArt:hover .sceneThumb{transform:scale(1.05)}
+.sceneThumb:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(45,23,7,.68),rgba(69,35,13,.44) 48%,transparent 100%)}
+.sceneThumb .faceArt{object-position:75% 30%}
+.hajapolas .sceneThumb .ritualArt{top:92%}
+.thumbText{display:flex;flex-direction:column;align-items:flex-start;gap:1vw;margin-left:7%;color:#fffdf6;text-shadow:0 2px 9px #24130475}
+.thumbText strong{font:400 clamp(1.45rem,2.36vw,3.8rem)/1.05 var(--serif);letter-spacing:-.02em;max-width:13ch;text-wrap:balance}
+.thumbText>span{display:flex;align-items:center;gap:13px;font-size:clamp(.68rem,.82vw,.88rem);font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.miniShop{padding-block:clamp(46px,6vw,104px);scroll-margin-top:var(--nav)}
+.miniShop .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4vw}
+.miniShop .photo{aspect-ratio:1.12}
+.miniShop .pair{margin-bottom:clamp(20px,2vw,40px)}
+.miniShop h2{margin-bottom:.2em}
+.miniShop .grid .cost{margin-top:auto}
+.origin,.careFeature{display:grid;grid-template-columns:1fr 1fr;scroll-margin-top:var(--nav);background:#f7ecde}
+.originPhoto,.careShot{position:relative;display:block;overflow:hidden;min-height:clamp(426px,39vw,780px)}
+.originPhoto img,.salonLink img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.originText,.careInfo{align-self:center;padding:clamp(45px,5.4vw,108px) var(--pad)}
+.origin h2,.careFeature h2{font-size:clamp(2.35rem,3.85vw,4.7rem);margin:.46em 0;letter-spacing:-.035em;text-wrap:balance}
+.origin p,.careFeature p{font-size:clamp(.95rem,1.08vw,1.18rem);line-height:1.78;color:#53473b;text-wrap:pretty}
+.origin p+p{margin-top:.7em}
+.foundLinks{display:flex;flex-wrap:wrap;gap:1em 1.8em;margin-top:1.8em;align-items:center}
+.careFeature{background:#fffdf7}
+.careFeature.arcapolas .careShot,.careFeature.hajapolas .careShot{order:2}
+.careFeature.testapolas{background:#faf0e6}
+.careShot .faceArt{object-position:87% 45%}
+.careShot .careName{display:block;position:absolute;bottom:0;left:0;right:0;color:white;background:linear-gradient(transparent,#37160061);padding:11% 9% 5%;font:italic 400 clamp(3rem,6vw,7.25rem)/1.1 'Times New Roman',serif;letter-spacing:-.045em}
+.careShot .threads{mask-image:none;-webkit-mask-image:none;opacity:.65}
+.careAct{display:flex;gap:1.5vw;align-items:flex-start;margin-top:1.65em}
+.careAct a{display:grid;justify-items:center;gap:.7em;font-size:clamp(.68rem,.88vw,.96rem);text-align:center;min-width:6em}
+.careAct a>span{display:block;width:clamp(53px,4.8vw,95px);aspect-ratio:1;position:relative;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px var(--cream),0 0 0 4px #b58f5e73}
+.careAct .macro{display:block;width:100%;height:100%;transition:scale .7s}
+.careAct a:hover .macro{scale:1.2}
+.careFeature.in-view .careShot :is(.ritualArt,.faceArt){animation:driftCam 2s both}
+.salonLink a{position:relative;display:flex;isolation:isolate;min-height:260px;justify-content:center;align-items:center;text-align:center;padding:35px 5%;color:white;font:400 clamp(2rem,4vw,5rem)/1.2 var(--serif)}
+.salonLink img{z-index:-2}
+.salonLink a:after{content:'';position:absolute;inset:0;background:#311d0b91;z-index:-1}
+.salonLink em{font:500 1rem/2 var(--sans);display:block;margin-top:1rem}
+.onlyAtlas{padding-top:var(--nav)}
+.faceEdit>.line{margin-bottom:36px}
+#tovabb:not(.section){padding:1rem 5vw 4rem;text-align:center}
+@media(max-width:1099px){
+ :root{--nav:107px}
+ body:not(.cinema) #top{padding:0 4vw 42px;justify-content:space-between}
+ body:not(.cinema) #top .brand{position:absolute;left:50%;transform:translateX(-50%)}
+ body:not(.cinema) #top nav.families{position:absolute;bottom:0;inset-inline:0;height:42px;border-top:1px solid #9b723a2b;display:flex;justify-content:space-evenly;gap:0}
+ body:not(.cinema) #top .families a{display:flex;align-items:center;height:100%;text-align:center;justify-content:center;line-height:1.16;white-space:normal}
+ .showcase{height:clamp(395px,55svh,55vw)}
+ .vignette .sceneText{margin-left:4%;width:51%;margin-bottom:4svh}
+ .campaignTitle{font-size:4.9vw}
+ .sceneText p{line-height:1.45}
+ .showControls{left:3%;bottom:8px}
+ .triptych{gap:1vw;padding:1.5vw}
+ .panelArt{height:clamp(138px,21svh,20vw)}
+ .originText,.careInfo{padding:40px 4vw}
+ .careFeature h2{font-size:2.5rem}
+}
+@media(max-width:760px){
+ :root{--nav:96px}
+ body:not(.cinema) #top{padding:0 3.3vw 40px}
+ body:not(.cinema) #top .brand img{width:clamp(122px,34vw,157px)}
+ body:not(.cinema) #top .browse{gap:1.4vw}
+ body:not(.cinema) #top .browse a{font-size:clamp(.65rem,2.85vw,.8rem)}
+ body:not(.cinema) #top .tools{gap:2.5vw}
+ body:not(.cinema) #top .tools [data-panel=fav]{display:none}
+ body:not(.cinema) #top nav.families{display:grid;grid-template-columns: .92fr 1.36fr .93fr 1.21fr;height:40px;padding-inline:1vw;font-size:clamp(.66rem,2.77vw,.88rem);font-weight:500;letter-spacing:-.02em}
+ body:not(.cinema) #top nav.families a{padding:0 1px;text-wrap:balance}
+ .showcase{height:clamp(370px,calc(73svh - var(--nav)),650px);--copy:clamp(186px,26svh,242px);background:#fcf4e8}
+ .vignette{display:block;--fade:#fcf4e8!important}
+ .vignette .visual{bottom:calc(var(--copy) - 13px);background:#f9e3c6}
+ .vignette .visual:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#fcf4e8,transparent 18%);z-index:3}
+ .vignette .canvasArt{left:0;mask-image:none;-webkit-mask-image:none}
+ .vignette .canvasArt .faceArt{object-position:72% 45%}
+ .vignette.hajapolas .canvasArt .ritualArt{top:60%}
+ .vignette .threads{mask-image:none;-webkit-mask-image:none;opacity:.5}
+ .miniJar{width:min(35cqw,52cqh);left:23%;top:61%}
+ .flacon{left:21%}
+ .vignette .sceneText{width:100%;position:absolute;margin:0;text-align:center;bottom:0;height:var(--copy);padding:0 3%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:clamp(7px,1.3svh,15px)}
+ .sceneText .kicker{font-size:clamp(.60rem,2.49vw,.76rem);margin:0;gap:10px;justify-content:center}
+ .sceneText .kicker:after{content:''}
+ .sceneText .kicker i,.sceneText .kicker:after{width:23px;background:#a5834b;height:1px}
+ .campaignTitle{font-size:clamp(26px,min(8.7vw,4.7svh),48px);line-height:1.04;letter-spacing:-.038em}
+ .sceneText p{font-size:clamp(.7rem,2.95vw,.9rem);max-width:34em;line-height:1.38;width:100%;margin:0}
+ .viewLine{font-size:.76rem;min-height:40px;gap:16px}
+ .showControls{inset:10px auto auto 10px;background:#fffaf0ea;gap:2px;color:#422809;padding:0 3px;border-radius:30px;font-size:.62rem}
+ .showControls button{width:32px;height:34px}
+ .showControls #hold{padding-left:4px}
+ .showTrack{width:34px;height:1px}
+ .triptych{padding:10px 2.4vw 0;gap:1.5vw}
+ .panelArt{height:auto;align-items:stretch;flex-direction:column;background:none}
+ .sceneThumb{height:clamp(76px,15svh,34vw);position:relative;inset:auto;z-index:0}
+ .sceneThumb .faceArt{object-position:86% 44%}
+ .hajapolas .sceneThumb .ritualArt{top:54%}
+ .sceneThumb:after{display:none}
+ .thumbText{margin:0;align-items:center;gap:0;color:#3b2719;text-shadow:none;text-align:center}
+ .thumbText strong{font:400 clamp(13px,3.8vw,22px)/1.14 var(--serif);max-width:100%;min-height:2.95em;display:flex;justify-content:center;align-items:center}
+ .thumbText>span{display:none}
+ .panelArt:after{content:'';height:1px;background:#ad823e;width:24px;margin:2px auto}
+ .miniShop .grid{grid-template-columns:1fr;gap:10px}
+ .miniShop .grid .card{display:grid;grid-template-columns:36% minmax(0,1fr);grid-template-rows:auto auto;column-gap:4%;border-bottom:1px solid var(--rule);padding:12px 0}
+ .miniShop .grid .photo{grid-row:1/3;align-self:center;aspect-ratio:.86;width:100%}
+ .miniShop .grid .caption{padding:0;align-self:end;margin:0}
+ .miniShop .grid .caption h3{font-size:clamp(1.1rem,4.7vw,1.6rem)}
+ .miniShop .grid .caption span{font-size:.75rem;line-height:1.3}
+ .miniShop .grid .cost{margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:5px 13px;align-items:center;align-self:start;font-size:.8rem}
+ .miniShop .grid .cost .line{font-size:.78rem}
+ .miniShop .pair{display:block;margin-bottom:12px}
+ .miniShop h2{font-size:clamp(2rem,8.4vw,3rem)}
+ .origin,.careFeature{display:flex;flex-direction:column}
+ .careFeature .careShot,.careFeature.arcapolas .careShot,.careFeature.hajapolas .careShot,.originPhoto{width:100%;min-height:0;height:min(68vw,380px);order:0}
+ .hajapolas .careShot .ritualArt{top:65%}
+ .originText,.careInfo{padding:30px 6vw 43px}
+ .origin h2,.careFeature h2{font-size:clamp(2rem,8vw,3.2rem)}
+ .origin p,.careFeature p{font-size:.91rem;line-height:1.65}
+ .careAct{justify-content:space-between;gap:4px}
+ .careAct a{font-size:.69rem}
+ .careAct a>span{width:61px}
+ .foundLinks{gap:14px;align-items:flex-start;flex-direction:column}
+ .salonLink a{min-height:235px}
+}
+@media(max-width:760px) and (max-height:705px){
+ :root{--nav:87px}
+ body:not(.cinema) #top{padding-bottom:38px}
+ body:not(.cinema) #top nav.families{height:38px}
+ .showcase{--copy:171px;height:calc(74svh - var(--nav));min-height:323px}
+ .sceneText .kicker{font-size:.59rem}
+ .vignette .sceneText{gap:6px}
+ .sceneText p{font-size:.68rem}
+ .campaignTitle{font-size:min(8.2vw,4.8svh)}
+ .sceneThumb{height:14svh}
+ .sceneText .viewLine{min-height:35px}
+}
+@media(max-width:366px){
+ body:not(.cinema) #top .browse a{display:none}
+ body:not(.cinema) #top nav.families{font-size:3vw}
+ .sceneText p{font-size:.64rem}
+ .thumbText strong{font-size:3.88vw}
+}
+@media(max-width:760px) and (min-width:520px) and (min-height:706px){
+ .sceneText p{font-size:.79rem}
+ .showcase{--copy:226px}
+ .campaignTitle{font-size:min(7vw,4.65svh)}
+}
+@media(min-width:761px) and (max-height:680px){
+ .showcase{height:clamp(325px,59svh,440px)}
+ .sceneText p{margin:10px 0 14px;line-height:1.43}
+ .showControls{bottom:3px}
+ .vignette .sceneText{margin-bottom:28px}
+ .campaignTitle{font-size:min(4.5vw,7.3svh)}
+ .panelArt{height:21svh}
+}
+@media(prefers-reduced-motion:reduce){
+ #opening *, .careFeature *{animation:none!important;transition:none!important}
+ .threads{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -1693,7 +1916,70 @@ const navPages=Object.entries(pages);
 const navShop=Object.entries(shelves).slice(1).map(([id,t])=>['webshop/'+id,t]);
 const specials=[['miert','Miért BioContour?'],['egyediseg','A BioContour egyedisége'],['probtx','A ProBTX lifting komplex egyedisége'],['peptidek','A négy peptid'],['vizsgalat','Klinikailag igazolt eredmények'],['hatoanyagok','Hatóanyagok'],['rutin','Szépségrutin'],['magazin','Szépségkalauz'],['irasok','Magazin'],['felfedezes','További oldalak']];
 const menu=()=>`<nav class="links"><a href="#kezdolap">Főoldal</a><a href="#webshop">Webshop <small>${catalog.length} termék</small></a><div class="mininav">${linkset(navShop)}</div><button data-panel="fav">Kedvencek</button>${linkset(specials.concat(navPages))}</nav>`;
-$('#top').innerHTML=`<nav><button data-panel="menu" aria-label="Menü" class="menuToggle">${ic('menu',24)}<span>Menü</span></button><a href="#webshop">Webshop</a><a class="whyTop" href="#miert">Miért BioContour?</a><a class="proofTop" href="#vizsgalat">Klinikailag igazolt eredmények</a></nav>${logo}<nav class="tools"><a class="atlasTop" href="#hatoanyagok">Hatóanyagok</a><a class="salonTop" href="#szalon">Kezelések és árak</a><a href="#rolunk">Rólunk</a><button aria-label="Keresés" data-panel="search">${ic('search',23)}</button><button aria-label="Kedvencek" data-panel="fav">${ic('heart',23)}<i id="favmark" hidden></i></button><button data-panel="cart" aria-label="Kosár">${ic('bag',23)}<span id="count">0</span></button></nav><nav class="phoneLinks" aria-label="Kiemelt oldalak"><a href="#webshop">Webshop</a><a class="whyTop" href="#miert">Miért BioContour?</a><a class="proofTop" href="#vizsgalat">Klinikailag igazolt eredmények</a><a href="#szalon">Kezelések és árak</a></nav>`;
+// The three links stay in place even while the opening film changes scene.
+const families=[
+ {id:'arcapolas',line:'A professzionális lifting élménye',head:'Szalonminőségű<br>szépségápolás <em>otthon.</em>',note:'Professzionális hatóanyagok. Természetes összetevők. Mindennapi luxus.',action:'Felfedezem az arcápolást',name:'ProBTX',key:'day',ingredients:[0,4,5],extra:'A négy peptidet és az Acmella virágkivonatát a Ragyogó Ébredés nappali krémben kétféle hialuronsav egészíti ki. Ismerd meg a négy ProBTX formulát, a könnyű szérumtól a gazdag éjszakai krémig.'},
+ {id:'testapolas',line:'Alakformálás és testápolás',head:'Formásabb idomok,<br><em>feszesebb bőr.</em>',note:'Mangóillatú testápoló vagy könnyű, illatmentes gél? Válassz a bőröd és a napi rutinod szerint.',action:'Felfedezem a testápolást',name:'Alakformálás',key:'p1738',ingredients:[23,24,31],extra:'A Fitt forma és bomba kontúr géllel a combot, a csípőt és a hasat ápolhatod. Ha az egész testedre keresel krémet, próbáld ki a Fiatalos karcsúság mangóillatú testápolót.'},
+ {id:'hajapolas',line:'FibrePlex hajápolás',head:'A ragyogó,<br><em>egészséges haj titka.</em>',note:'Kötéserősítő ápolás keratinnal, kollagénnel és hialuronsavval, a hajtövektől a hajvégekig.',action:'Felfedezem a hajápolást',name:'FibrePlex',key:'p4818',ingredients:[51,6,5],extra:'A FibrePlex sampon keratinnal, kollagénnel és hialuronsavval ápolja az igénybe vett hajat. Hajmosás után a balzsam megkönnyíti a kifésülést, a hajvégápoló pedig segít lesimítani a szálakat.'}
+];
+const familyRoutes=['arcapolas','testapolas','hajapolas','csomagok'];
+const familyNav=familyRoutes.map(c=>`<a href="${category(c)}">${c==='csomagok'?'Csomagajánlatok':shelves[c]}</a>`).join('');
+const hairline=`<svg viewBox="0 0 32 14" width="32" height="14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 7h30m-6-6 6 6-6 6"/></svg>`;
+const familyArt=i=>i?`<span class="ritualArt ${families[i].id}"></span>`:`<img class="faceArt" src="${img('dayface')}" alt="">`;
+function strands(i){
+ const path=n=>i===2?`M-40 ${360+n*4} C290 ${640-n*6} 440 ${130+n*7} 1040 ${410+n*2}`:`M-40 ${310+5*n} C175 ${90+n*10} 420 ${760-n*6} 1050 ${305+n*7}`;
+ return `<svg class="threads" viewBox="0 0 1000 560" preserveAspectRatio="none" fill="none" aria-hidden="true">${Array.from({length:i===2?18:8},(_,n)=>`<path d="${path(n)}" stroke="${n%2?'#fffbd9':'#ffce77'}" stroke-width="${n%3?.8:1.55}" style="--delay:${n*-.125}s"/>`).join('')}</svg>`;
+}
+const scenePack=i=>i?`<span class="flacon"><img alt="" src="${img(families[i].key)}"></span>`:`<span class="miniJar">${jarFilm()}</span>`;
+function opening(){
+ return `<section id="opening" aria-label="BioContour termékcsaládok" aria-roledescription="képes bemutató" data-family="0">
+ <h1 class="onlyRead">BioContour – Szalonminőségű szépségápolás otthon. Arcra. Testre. Hajra.</h1>
+ <div class="showcase">
+ ${families.map((f,i)=>`<div class="vignette ${f.id} ${i?'':'chosen'}" data-take="${i}" ${i?'inert aria-hidden="true"':''}>
+ <a class="visual" href="${category(f.id)}" tabindex="-1" aria-label="${shelves[f.id]}"><span class="canvasArt">${familyArt(i)}</span>${strands(i)}${scenePack(i)}</a>
+ <div class="sceneText">${label('Arcra. Testre. Hajra.')}<div class="campaignTitle">${f.head}</div>
+ <p>${f.note}</p><a href="${category(f.id)}" class="viewLine">${f.action} ${hairline}</a></div>
+ </div>`).join('')}
+ <div class="showControls">
+ <button data-dir="-1" aria-label="Előző termékcsalád">${ic('down',17)}</button>
+ <span class="takeNum">01</span><span class="showTrack"><i></i></span><span>03</span>
+ <button data-dir="1" aria-label="Következő termékcsalád">${ic('down',17)}</button>
+ <button id="hold" aria-label="Szünet">${ic('pause',15)}</button>${soundButton()}
+ </div></div>
+ <nav class="triptych" aria-label="Termékcsaládok">${families.map((f,i)=>`<a href="${category(f.id)}" class="panelArt ${f.id}"><span class="sceneThumb">${familyArt(i)}</span><span class="thumbText"><strong>${shelves[f.id]}</strong><span>Felfedezem ${hairline}</span></span></a>`).join('')}</nav>
+ </section>`;
+}
+function miniShop(id,eyebrow,title,items,cat,cta){
+ return `<section class="section miniShop" id="${id}">${label(eyebrow)}<div class="pair"><h2>${title}</h2>${jump(category(cat),cta)}</div>${cards(items)}</section>`;
+}
+function sharedMission(){
+ return `<section class="origin" id="miert"><div class="originPhoto"><img loading="lazy" src="${img('goldenLaboratory')}" alt="Acmella-virágok, aranyszínű szérumcsepp és krém"></div>
+ <div class="originText">${label('Miért BioContour?')}<h2>Székesfehérvárról<br><em>a fürdőszobádba.</em></h2>
+ <p>A szalonunkban nap mint nap ugyanaz a kérdés tér vissza. Hogyan folytathatod otthon az ápolást két kezelés között?</p>
+ <p>A BioContournál a szalonban szerzett tapasztalatot vegyészmérnöki és bőrgyógyászati szakértelemmel kapcsoljuk össze. Az arcápolóinkban peptideket, a testápolóinkban célzott növényi kivonatokat, a hajápolóinkban keratint is találsz.</p>
+ <div class="foundLinks">${jump('#rolunk','Ismerj meg minket')}${jump('#szalon','Kezelések és árak')}</div></div></section>`;
+}
+function familyFeature(f,i){
+ return `<section id="care-${i}" class="careFeature ${f.id}"><a href="${category(f.id)}" class="careShot" aria-label="${shelves[f.id]}">${familyArt(i)}${strands(i)}<span class="careName">${f.name}</span></a>
+ <div class="careInfo">${label('0'+(i+1)+' · '+shelves[f.id])}<h2>${['A professzionális <em>lifting élménye</em>','Krém vagy <em>gél?</em>','FibrePlex <em>hajápolás</em>'][i]}</h2>
+ <p>${f.extra}</p><div class="careAct">${f.ingredients.map(n=>`<a href="#hatoanyagok/${n}"><span>${macro(n)}</span>${botanics[n][0]}</a>`).join('')}</div>
+ <div class="foundLinks"><a class="viewLine" href="${category(f.id)}">${f.action} ${hairline}</a>
+ ${i===0?jump('#arcfilm','ProBTX bemutatófilm'):jump(url(i===1?'p2643':'p4840'),i===1?'Bombaforma csomag':'FibrePlex csomag')}</div></div></section>`;
+}
+function newHome(){
+ return opening() + miniShop('kedvencek','Három termékcsalád','Vásárlóink <em>kedvencei</em>',['eye','p1735','p4829'],'all','Összes termék')
+ + sharedMission()+families.map(familyFeature).join('')
+ + miniShop('szettek','Egymást kiegészítő termékek','Csomag<em>ajánlatok</em>',['p6264','p2643','p4840'],'csomagok','Összes csomag')
+ + studyBlock()
+ + `<section id="tovabb" class="section miniShop">${label('Szépségkalauz')}<div class="pair"><h2>Tippek <em>otthonra</em></h2>${jump('#magazin','Összes cikk')}</div>${articles(['eye','p1735','p4840'])}</section>
+ <div class="salonLink"><a href="#szalon">${oldpic('salon2')}<span>Székesfehérvári szalonunk <em>Kezelések és árak ${hairline}</em></span></a></div>`;
+}
+function arcStudio(){
+ return hero()+brandMission().replace('id="miert"','id="arckuldetes"')+peptideFilm()+botanical()+formulaStory()+atlas()+routine()+
+ `<section class="section" id="webshop">${label('BioContour Professional')}<div class="pair"><h2>ProBTX <em>arcápolás</em></h2>${jump('#webshop','Összes termék')}</div>${cards(keys)}</section><div id="tovabb">${jump('#kezdolap','Vissza a főoldalra')}</div>`;
+}
+
+$('#top').innerHTML=`<nav class="browse"><button data-panel="menu" aria-label="Menü" class="menuToggle">${ic('menu',24)}<span>Menü</span></button><a href="#webshop">Webshop</a></nav>${logo}<nav class="families" aria-label="Kategóriák és csomagok">${familyNav}</nav><nav class="tools"><button aria-label="Keresés" data-panel="search">${ic('search',23)}</button><button aria-label="Kedvencek" data-panel="fav">${ic('heart',23)}<i id="favmark" hidden></i></button><button data-panel="cart" aria-label="Kosár">${ic('bag',23)}<span id="count">0</span></button></nav>`;
 $('#footer').innerHTML=`<div>${logo}<span>Bőrfeszesítés mesterfokon</span><a href="mailto:info@biocontour.hu">info@biocontour.hu</a><a href="tel:+36705748223">+36 70 574 8223</a></div>
 <div><strong><a href="#webshop">Webshop</a></strong>${linkset(navShop)}</div><div><strong>Felfedezés</strong>${linkset(specials.concat(navPages.slice(0,4)))}</div>
 <div><strong>Segítség</strong>${linkset(navPages.slice(4))}<a href="https://www.biocontour.hu/aszf/" target="_blank" rel="noopener">ÁSZF ↗</a><a href="https://www.biocontour.hu/adatkezelesi-tajekoztato/" target="_blank" rel="noopener">Adatkezelés ↗</a><a href="https://www.biocontour.hu/impresszum/" target="_blank" rel="noopener">Impresszum ↗</a></div>
@@ -1707,11 +1993,7 @@ function card(k){
  <div class="cost"><div>${cash(k)}</div><button class="line" data-add="${k}">Kosárba teszem</button></div></article>`
 }
 const cards=items=>`<div class="grid">${items.map(card).join('')}</div>`;
-function collection(){
- return `<section class="section" id="webshop">${label('BioContour Professional')}<div class="pair"><h2>ProBTX <em>arcápolás</em></h2>${jump('#webshop','Összes termék')}</div>${cards(keys)}</section>
- <section class="discover" id="tovabb">${['testapolas','hajapolas','szalon'].map((cat,i)=>`<a href="${i<2?category(cat):'#szalon'}">${i<2?`<div class="ritualArt ${cat}"></div>`:oldpic('salon2')}<span>${shelves[cat]||'Szalon'} <i>↗</i></span></a>`).join('')}</section>
- <section class="section">${label('Szépségkalauz')}<div class="pair"><h2>Tippek <em>otthonra</em></h2>${jump('#magazin','Összes cikk')}</div>${articles(['eye','p1735','p4840'])}</section>`;
-}
+
 let sorting='default',view='',rendered='';
 const filterItems=cat=>catalog.filter(k=>cat==='all'||products[k].cat===cat);
 function filters(cat,page){
@@ -1730,10 +2012,10 @@ function listing(cat,guide){
  <div class="pair"><h1>${heading}<sup>${list.length}</sup></h1>${guide?'':`<label class="sorting"><select id="sort" aria-label="Termékek rendezése">${[['default','Ajánlott sorrend'],['up','Ár szerint növekvő'],['down','Ár szerint csökkenő'],['name','Név szerint']].map(([v,t])=>`<option value="${v}" ${sorting===v?'selected':''}>${t}</option>`).join('')}</select>${ic('down',16)}</label>`}</div>
  ${guide?jump('#irasok','A magazin összes írása'):''} ${filters(cat,guide?'magazin':'webshop')}
  <div id="matches" aria-live="polite">${guide?articles(list):shopGrid(cat)}</div>
- ${!guide&&cat==='arcapolas'?`<section class="faceEdit">${label('ProBTX · A négy peptid')}${peptideRibbon()}<div class="sigLinks">${jump('#egyediseg','Miért BioContour?')}${jump('#probtx','A ProBTX lifting komplex egyedisége')}${jump('#vizsgalat','Klinikailag igazolt eredmények')}</div></section>`:''}</section>`;
+ ${!guide&&cat==='arcapolas'?`<section class="faceEdit">${jump('#arcfilm','A ProBTX bemutatófilm indítása')}${label('ProBTX · A négy peptid')}${peptideRibbon()}<div class="sigLinks">${jump('#egyediseg','Miért BioContour?')}${jump('#probtx','A ProBTX lifting komplex egyedisége')}${jump('#vizsgalat','Klinikailag igazolt eredmények')}</div></section>`:''}</section>`;
 }
 document.addEventListener('change',e=>{
- if(e.target.id==='sort'){sorting=e.target.value;$('#matches').innerHTML=shopGrid(routeCat());save()}
+ if(e.target.id==='sort'){sorting=e.target.value;$('#matches').innerHTML=shopGrid(routeCat());save();if(stage)measureStory()}
 });
 const recommendations=k=>{
  const p=products[k],relevant=catalog.filter(i=>products[i].parts?.includes(k));
@@ -2059,7 +2341,7 @@ function jumpTo(scene){
 function initScene(){
  if(typeof requestAnimationFrame!=='function')return;
  inspector?.disconnect();stage=null;
- if(view==='home'){
+ if($('#journey')){
   stage={track:$('#journey'),hero:$('.hero'),boxWidth:$('.floatbox').offsetWidth,jar:$('.flight'),cap:$('.jar-lid'),mouth:$('.jar-body'),levitate:$('.levitate'),story:$('.swirl'),cover:$('#cover'),formula:$('.formula'),rows:[...document.querySelectorAll('.formula-list>div')],bot:$('#botanical'),flower:$('.flower'),flowerText:$('.flower .bioCopy'),flowerImg:$('.flower img'),water:$('.water'),waterText:$('.water .bioCopy'),waterImg:$('.water img'),bubbles:$('.bubbles'),chapters:document.querySelectorAll('.chapters button')};
   measureStory();document.fonts?.ready.then(()=>{if(stage){stage.boxWidth=$('.floatbox').offsetWidth;measureStory()}});
  }
@@ -2067,7 +2349,7 @@ function initScene(){
   inspector=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){
    entry.target.classList.add('in-view');inspector.unobserve(entry.target);
   }},{threshold:0,rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.card,.step,.routineArt,.planet,.section>h2,.atlas>h2,#rolunk>h2,.inc-portrait').forEach(el=>{
+  document.querySelectorAll('.careFeature,.card,.step,.routineArt,.planet,.section>h2,.atlas>h2,#rolunk>h2,.inc-portrait').forEach(el=>{
    el.classList.add('unveil');inspector.observe(el);
   });
  }
@@ -2278,7 +2560,7 @@ function tourStops(){
  const flower=s.botStart+.083*s.botLength,water=s.botStart+.958*s.botLength;
  const end=at('#tovabb');
  const [p0,p1,p2,p3]=s.pepAt;
- const mission=at('#miert'),reasons=at('#egyediseg'),lab=at('#probtx'),story=at('#formulak'),clinical=at('#vizsgalat'),readData=s.w<=850;
+ const mission=at('#arckuldetes'),reasons=at('#egyediseg'),lab=at('#probtx'),story=at('#formulak'),clinical=at('#vizsgalat'),readData=s.w<=850;
  const visibleHeight=innerHeight-$('#top').offsetHeight;
  const missionEnd=Math.max(mission,reasons-visibleHeight);
  const reasonsEnd=Math.max(reasons,s.pepTop-innerHeight);
@@ -2469,29 +2751,77 @@ window.addEventListener('wheel',()=>{if(film)endTour()},{passive:true});
 window.addEventListener('touchmove',()=>{if(film)endTour()},{passive:true});
 window.addEventListener('pointerdown',e=>{if(film&&!e.target.closest?.('#filmBar,#top'))endTour()},{passive:true});
 
-function introOnOpen(){
- if(!stage||!playing||!['','#kezdolap'].includes(location.hash))return;
- let pending=true;
- function cancelIntro(){pending=false}
- function launch(){
-  if(!pending||document.hidden)return;
-  requestAnimationFrame(()=>{
-   if(!pending||document.hidden||!stage||film||current||dialog.open||scrollY>3)return;
-   pending=false;startTour();
-  });
- }
- for(const event of ['pointerdown','keydown','touchstart','wheel','hashchange','pagehide']){
-  window.addEventListener(event,cancelIntro,{once:true,passive:true});
- }
- const loaded=()=>{
-  if(document.fonts?.ready)document.fonts.ready.then(launch,launch);
-  else launch();
-  document.addEventListener('visibilitychange',launch);
- };
- if(document.readyState==='complete')loaded();
- else window.addEventListener('load',loaded,{once:true});
+let reel=null;
+function disposeReel(){
+ if(!reel)return;
+ reel.abort.abort();reel.watch?.disconnect();cancelAnimationFrame(reel.raf);
+ reel=null;
 }
-
+function mountReel(){
+ const root=$('#opening');
+ if(!root)return;
+ const takes=[...root.querySelectorAll('.vignette')],control=$('#hold'),bar=$('.showTrack i');
+ const r=reel={pos:0,ms:0,last:0,paused:!playing,inside:true,visible:false,raf:0,frame:-1,abort:new AbortController()};
+ const signal=r.abort.signal,period=7600;
+ const jar=$('.miniJar'),cap=jar.querySelector('.jar-lid'),halves=jar.querySelectorAll('img');
+ const scenes=new Map();
+ function jarTurn(q){
+  const n=Math.round(q*28);
+  if(n===r.frame)return;
+  r.frame=n;
+  cap.style.transform='translate3d('+8*q+'%,'+(-73*q)+'%,0) rotate('+q*10.5+'deg)';
+  if(!scenes.has(n)){const pic=new Image();pic.src=img('studio'+n);scenes.set(n,pic)}
+  const pic=scenes.get(n),swap=()=>{if(reel===r&&r.frame===n)halves.forEach(x=>x.src=pic.src)};
+  if(pic.complete)swap();else pic.onload=swap;
+ }
+ function choose(p){
+  r.pos=(p+takes.length)%takes.length;r.ms=0;r.last=0;root.dataset.family=r.pos;
+  takes.forEach((take,i)=>{
+   take.classList.toggle('chosen',i===r.pos);
+   take.inert=i!==r.pos;
+   take.setAttribute('aria-hidden',String(i!==r.pos));
+  });
+  $('.takeNum').textContent=two(r.pos+1);
+  bar.style.transform='scaleX(0)';
+  if(!r.pos)jarTurn(0);
+ }
+ function tick(t){
+  if(!r.visible||r.paused||reel!==r)return;
+  if(r.last)r.ms+=Math.min(120,t-r.last);
+  r.last=t;
+  if(r.ms>=period)choose(r.pos+1);
+  const x=r.ms/period;
+  if(!r.pos)jarTurn(smooth(.08,.47,x)*(1-smooth(.79,.99,x)));
+  bar.style.transform='scaleX('+x+')';
+  r.raf=requestAnimationFrame(tick);
+ }
+ function sync(){
+  cancelAnimationFrame(r.raf);
+  r.last=0;r.visible=r.inside&&!document.hidden&&!dialog.open;
+  const running=r.visible&&!r.paused;
+  root.classList.toggle('freeze',!running);
+  control.innerHTML=ic(r.paused?'play':'pause',15);
+  control.setAttribute('aria-label',r.paused?'Lejátszás':'Szünet');
+  if(running)r.raf=requestAnimationFrame(tick);
+  if(running&&wantsMusic){soundOn=true;music()}
+  else{soundOn=false;silence();refreshAudio()}
+ }
+ control.addEventListener('click',()=>{r.paused=!r.paused;sync()},{signal});
+ root.querySelectorAll('[data-dir]').forEach(x=>x.addEventListener('click',()=>choose(r.pos+Number(x.dataset.dir)),{signal}));
+ root.querySelector('.showcase').addEventListener('focusin',e=>{if(e.target.closest('.vignette')){r.paused=true;sync()}},{signal});
+ let x0=0,y0=0;
+ const stageEl=root.querySelector('.showcase');
+ stageEl.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{signal,passive:true});
+ stageEl.addEventListener('touchend',e=>{const x=x0-e.changedTouches[0].clientX,y=y0-e.changedTouches[0].clientY;if(Math.abs(x)>48&&Math.abs(x)>Math.abs(y)*1.6)choose(r.pos+(x>0?1:-1))},{signal,passive:true});
+ document.addEventListener('visibilitychange',sync,{signal});
+ dialog.addEventListener('toggle',sync,{signal});
+ window.addEventListener('pageshow',sync,{signal});
+ if('IntersectionObserver' in window){
+  r.watch=new IntersectionObserver(([entry])=>{if(reel!==r)return; r.inside=entry.isIntersecting&&entry.intersectionRatio>.13;sync()},{threshold:[0,.14]});
+  r.watch.observe(stageEl);
+ }
+ sync();
+}
 
 const littleSteps=[
  ['Fürdetés','A 2 az 1-ben fürdetővel a baba bőrét és haját is megmoshatod.'],
@@ -2642,21 +2972,26 @@ function route(){
  if(path!==location.hash&&typeof history!=='undefined')history.replaceState(null,'',path);
  const [routeName,slug,part]=path.slice(1).split('/');
  const name=routeName==='kezelesek'?'szalon':routeName;
+ const isStudio=['arcfilm','peptidek','egyediseg','probtx','formulak','acmella','hialuronsav','rutin','arckuldetes'].includes(name);
+ const onlyAtlas=['hatoanyagok','osszetevok'].includes(name);
  const key=['termek','cikk'].includes(name)&&catalog.find(k=>products[k].slug===slug);
- const here=key?name:['webshop','magazin','felfedezes','irasok'].includes(name)||name==='olvas'&&Object.hasOwn(library,slug)||Object.hasOwn(pages,name)?name:'home';
- const ref=here==='home'||here==='babaapolas'?here:here+'/'+(slug||'');
- const id=key&&['komplex','leiras','hatoanyagok','eredmenyek'].includes(part)?part:here==='babaapolas'&&slug==='termekek'?slug:here==='home'&&['peptidek','miert','egyediseg','probtx','formulak','vizsgalat','rutin','hatoanyagok','osszetevok','tovabb'].includes(name)?name:'';
+ const here=isStudio?'studio':onlyAtlas?'atlas':key?name:['webshop','magazin','felfedezes','irasok'].includes(name)||name==='olvas'&&Object.hasOwn(library,slug)||Object.hasOwn(pages,name)?name:'home';
+ const ref=isStudio?'webshop/arcapolas':onlyAtlas?'atlas':here==='home'||here==='babaapolas'?here:here+'/'+(slug||'');
+ const id=isStudio?(name==='arcfilm'?'journey':name):key&&['komplex','leiras','hatoanyagok','eredmenyek'].includes(part)?part:here==='babaapolas'&&slug==='termekek'?slug:here==='home'&&['peptidek','miert','egyediseg','probtx','formulak','vizsgalat','rutin','hatoanyagok','osszetevok','tovabb'].includes(name)?name:'';
  const fresh=ref!==rendered;
  if(fresh){
-  rendered=ref;view=here;current=here==='termek'?key:'';
-  const heading=here==='olvas'?library[slug].name:here==='termek'?products[key].name:here==='cikk'?products[key].guide.title:here==='webshop'?(routeCat()==='all'?'Webshop':shelves[routeCat()]):here==='magazin'?'Szépségkalauz':({irasok:'Magazin',felfedezes:'Felfedezés'})[here]||pages[here];
+  disposeReel();rendered=ref;view=here;current=here==='termek'?key:'';
+  const heading=isStudio?'Arcápolás':onlyAtlas?'Hatóanyagok':here==='olvas'?library[slug].name:here==='termek'?products[key].name:here==='cikk'?products[key].guide.title:here==='webshop'?(routeCat()==='all'?'Webshop':shelves[routeCat()]):here==='magazin'?'Szépségkalauz':({irasok:'Magazin',felfedezes:'Felfedezés'})[here]||pages[here];
   document.title=heading?heading+' · BioContour':'BioContour · Bőrfeszesítés mesterfokon';
   document.body.classList.toggle('detail',here!=='home');
-  $('#main').innerHTML=here==='home'?hero()+brandMission()+peptideFilm()+botanical()+formulaStory()+atlas()+routine()+collection()+about():here==='olvas'?archivePage(slug):here==='termek'?pdp(key):here==='cikk'?article(key):['webshop','magazin'].includes(here)?listing(routeCat(),here==='magazin'):information(here);
-  initScene();save();
+  $('#main').innerHTML=here==='home'?newHome():isStudio?listing('arcapolas',false)+arcStudio():onlyAtlas?'<div class="onlyAtlas">'+atlas()+'</div>':here==='olvas'?archivePage(slug):here==='termek'?pdp(key):here==='cikk'?article(key):['webshop','magazin'].includes(here)?listing(routeCat(),here==='magazin')+(here==='webshop'&&routeCat()==='arcapolas'?arcStudio():''):information(here);
+  initScene();save();mountReel();
   const cat=$('.categoryNav [aria-current]');
   if(cat)cat.parentNode.scrollLeft=Math.max(0,cat.offsetLeft-cat.parentNode.offsetWidth/2+cat.offsetWidth/2);
  }
+ if(onlyAtlas){selectIngredient(/^\d+$/.test(slug)&&+slug<botanics.length?+slug:0)}
+ if(name==='arcfilm'&&stage){scrollTo(0,stage.origin);startTour();return}
+ if(playing&&view==='home'&&reel&&!reel.visible)refreshAudio();
  if(stage&&['hialuronsav','acmella'].includes(name)){
   scrollTo(0,stage.botStart+stage.botLength*(name==='hialuronsav'?.958:.083));
   drawScene();return;
@@ -2745,7 +3080,7 @@ document.addEventListener('touchend',e=>{const x=startX-e.changedTouches[0].clie
 window.addEventListener('hashchange',route);
 window.addEventListener('scroll',()=>$('#top').classList.toggle('solid',scrollY>45),{passive:true});
 route();
-introOnOpen();
+
 </script>
 </body>
 </html>
