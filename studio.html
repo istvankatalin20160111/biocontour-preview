@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-LAybs7sd1ZOkyx0wXBxWC591aLwGCirtOnsmb5doHWg='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'; frame-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-zOGuWERYWQkNMa6d1n61r5qzWInZySTB1rRLua5Fesg='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BioContour · Bőrfeszesítés mesterfokon</title>
 <meta name="robots" content="noindex,nofollow">
@@ -1827,12 +1827,14 @@ body.cinema #top .browse a{display:none}
 
 /* A separately lit, isolated product stage: product sizes refer to the full photograph.
    The text and stage each have their own space, including at the narrow breakpoint. */
+body:not(.cinema) #top nav.families .whyBrand{color:#80521c}
+@media(max-width:1259px){body:not(.cinema) #top nav.families .whyBrand{display:none}}
 #opening .showcase{height:clamp(422px,61svh,51vw);background:#fcf4e9}
 #opening .vignette{--ivory:#fff9f0;--aura:#e7bc87;--tint:#fff4db;--floor:#e8c599;transition:opacity .76s ease-in-out}
 #opening .testapolas{--ivory:#fff7ef;--aura:#dc9160;--tint:#ffe1cc;--floor:#e5b68f}
 #opening .hajapolas{--ivory:#fdf6e9;--aura:#bc8154;--tint:#f6cb86;--floor:#e7c89e}
 #opening .visual{background:linear-gradient(112deg,var(--ivory) 0%,var(--ivory) 34%,var(--tint) 75%,var(--aura) 100%)}
-.stillLife,.setting,.sun,.dew,.packPhoto,.gloss{position:absolute;display:block;inset:0;pointer-events:none}
+.stillLife,.setting,.sun,.atelierDrops,.packPhoto,.gloss{position:absolute;display:block;inset:0;pointer-events:none}
 .stillLife{left:43%;container-type:size;isolation:isolate}
 .setting{overflow:hidden;left:-24%;mask-image:linear-gradient(90deg,transparent 0%,#000 46%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 46%)}
 .setting>*{display:block;width:100%;height:100%;object-fit:cover}
@@ -1849,11 +1851,11 @@ body.cinema #top .browse a{display:none}
 .bevel{background:radial-gradient(ellipse at 40% 40%,#fffef3 0%,#fff9eee3 35%,transparent 80%),linear-gradient(142deg,#f9dfbe,#e7c196 49%,var(--floor) 72%,#fff0c8);box-shadow:inset 0 0 0 1.3px #fffbe5}
 .bevel:after{height:100%;background:linear-gradient(126deg,transparent 18%,#ffffff73 27%,transparent 32%,#fff6db70 61%,transparent 71%);opacity:.88}
 .cast{position:absolute;left:50%;bottom:-1.6%;transform:translateX(-50%);width:113%;height:7%;border-radius:50%;background:radial-gradient(ellipse,#55351096 2%,#733a0f4a 42%,transparent 71%);filter:blur(1.8px)}
-.arcapolas .portraitPack>.cast{bottom:9.1%;height:12%;width:min(98cqh,89cqw);left:51%}
-#opening .miniJar{position:absolute;top:85%;left:51%;width:min(72cqh,66cqw);aspect-ratio:840/548;display:block;z-index:2;translate:-50% -96.5%;transform-origin:50% 96.5%;transform:scale(1.23);filter:drop-shadow(3px 8px 8px #723d1621)}
+.arcapolas .portraitPack>.cast{bottom:9.5%;height:11%;width:min(94cqh,86cqw);left:51%}
+#opening .miniJar{position:absolute;top:85%;left:51%;width:min(71cqh,65cqw);aspect-ratio:840/548;display:block;z-index:2;translate:-50% -96.5%;transform-origin:50% 96.5%;transform:scale(1.23);filter:drop-shadow(3px 8px 8px #723d1621)}
 #opening .jar-body{transform-origin:50% 83%}
 #opening .jar-lid{filter:drop-shadow(0 3px 2px #76391124)}
- #opening .jar-lid:after,.gloss{content:'';position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(110deg,transparent 30%,#fffff548 43%,#fffffbbb 48%,transparent 60%);opacity:0}
+ #opening .jar-lid:after,.gloss{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 38%,#fffff54a 45%,#fffffbbc 48%,transparent 57%) 100% center / 270% 100% no-repeat;opacity:0}
 #opening .jar-lid:after{inset:17% 5% 22%;clip-path:inset(5% 0 5% round 8%);mix-blend-mode:overlay}
 #opening .vessel{display:block;position:absolute;bottom:15%;height:78cqh;width:20.43cqh;left:calc(51% - 23cqh);filter:drop-shadow(3px 8px 7px #6430112e)}
 #opening .testapolas .v0{height:72cqh;width:18.85cqh;bottom:13%;left:calc(51% - 20cqh);z-index:2}
@@ -1865,25 +1867,25 @@ body.cinema #top .browse a{display:none}
 .testapolas .packPhoto img{height:115.9%;width:auto;top:-8.05%;left:-178.1%;clip-path:polygon(45.8% 7.9%,46.1% 7.5%,46.9% 7.28%,55.8% 7.28%,56.7% 7.7%,56.8% 21.97%,58.35% 22.35%,58.4% 32.6%,61.1% 33.25%,62.05% 33.8%,62.58% 34.6%,62.58% 91.25%,61.65% 92.15%,59% 92.87%,55% 93.09%,46% 93.09%,42.45% 92.6%,41% 91.95%,40.3% 91.2%,40.3% 34.8%,40.8% 33.82%,42% 33.24%,44.06% 32.6%,44.06% 22.35%,45.8% 21.97%)}
 .testapolas .v1 img{clip-path:polygon(45.8% 7.9%,46.1% 7.5%,46.9% 7.28%,55.8% 7.28%,56.7% 7.7%,56.8% 21.97%,57.8% 22.45%,58.25% 23.1%,58.25% 32.6%,61.1% 33.25%,62.05% 33.8%,62.46% 34.6%,62.46% 91.25%,61.65% 92.15%,59% 92.87%,55% 93.09%,46% 93.09%,42.45% 92.6%,41% 91.95%,40.3% 91.2%,40.3% 34.8%,40.8% 33.82%,42% 33.24%,44.16% 32.6%,44.16% 23.03%,44.5% 22.44%,45.8% 21.97%)}
 .hajapolas .packPhoto img{height:155.2%;width:auto;top:-29.15%;left:-170.1%;clip-path:polygon(44.24% 19.36%,45.4% 18.99%,54.6% 18.99%,55.76% 19.36%,55.76% 27.72%,59.9% 28.36%,60.9% 28.97%,61.2% 30%,61.2% 81.68%,60.35% 82.4%,58% 82.94%,55.3% 83.12%,44.7% 83.12%,42% 82.94%,39.65% 82.4%,38.8% 81.68%,38.8% 30%,39.1% 28.97%,40.1% 28.36%,44.24% 27.72%)}
-.testapolas .gloss{inset:17.65% 18% 70.7%}
-.hajapolas .gloss{inset:.9% 25% 86.8%}
-.dew i{position:absolute;display:block;width:8cqh;aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 26% 17%,#fff 1%,#ffffebaf 4%,transparent 17%),radial-gradient(ellipse at 49% 44%,transparent 37%,#fff1c426 59%,#fffcd991 64%,#8a471f69 67%,transparent 72%),radial-gradient(ellipse at 66% 75%,#fffdeb 2%,#ffce6196 8%,transparent 34%),linear-gradient(134deg,#87471d30,#fffac438 44%,#ce8f353a);border:1px solid #fff9d980;box-shadow:inset 0 -3px 6px #f6aa5426,inset 0 3px 4px #ffffff89,3px 6px 9px #77471e19;left:15%;top:38%}
-.dew i:nth-child(2){left:10%;top:60%;width:3.3cqh}
-.dew i:nth-child(3){left:84%;top:38%;width:4cqh}
-.dew i:nth-child(4){left:89%;top:58%;width:9cqh}
-.dew i:nth-child(5){left:29%;top:17%;width:2cqh}
-.dew i:nth-child(6){left:81%;top:24%;width:1.8cqh}
-.testapolas .dew i:nth-child(odd),.hajapolas .dew{display:none}
+.testapolas .gloss{inset:17.95% 19.5% 71%}
+.hajapolas .gloss{inset:1% 26% 87.6%}
+.atelierDrops i{position:absolute;display:block;width:8cqh;aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 26% 17%,#fff 1%,#ffffebaf 4%,transparent 17%),radial-gradient(ellipse at 49% 44%,transparent 37%,#fff1c426 59%,#fffcd991 64%,#8a471f69 67%,transparent 72%),radial-gradient(ellipse at 66% 75%,#fffdeb 2%,#ffce6196 8%,transparent 34%),linear-gradient(134deg,#87471d30,#fffac438 44%,#ce8f353a);border:1px solid #fff9d980;box-shadow:inset 0 -3px 6px #f6aa5426,inset 0 3px 4px #ffffff89,3px 6px 9px #77471e19;left:15%;top:38%}
+.atelierDrops i:nth-child(2){left:10%;top:60%;width:3.3cqh}
+.atelierDrops i:nth-child(3){left:84%;top:38%;width:4cqh}
+.atelierDrops i:nth-child(4){left:89%;top:58%;width:9cqh}
+.atelierDrops i:nth-child(5){left:29%;top:17%;width:2cqh}
+.atelierDrops i:nth-child(6){left:83%;top:29%;width:1.8cqh}
+.testapolas .atelierDrops i:nth-child(odd),.hajapolas .atelierDrops{display:none}
 /* Slow camera movement and light on the gold closures. */
 @keyframes lensPull{from{transform:scale(1.11)}to{transform:scale(1.005)}}
-@keyframes softGlint{0%{transform:translateX(-96%);opacity:0}19%,66%{opacity:.83}100%{transform:translateX(96%);opacity:0}}
+@keyframes softGlint{0%{background-position:100% center;opacity:0}19%,66%{opacity:.83}100%{background-position:0 center;opacity:0}}
 @keyframes riseBottles{0%{transform:translate3d(var(--from),10%,0) rotate(var(--angle));opacity:0}25%{opacity:1}100%{transform:none;opacity:1}}
 @keyframes rimLight{from{transform:translateX(-24%)}to{transform:translateX(24%)}}
 @keyframes drifting{0%{transform:translate(-5%,-4%) scale(1)}100%{transform:translate(24%,-105%) scale(.78)}}
 @keyframes floatType{from{opacity:0;transform:translateY(.37em)}to{opacity:1;transform:none}}
 #opening .chosen .setting>*{animation:lensPull 9s cubic-bezier(.16,.6,.35,1) both}
 #opening .chosen .sun{animation:rimLight 8.8s ease-in-out both}
-#opening .chosen .dew i{animation:drifting 8.8s calc(-.5s * var(--j)) ease-in-out infinite alternate}
+#opening .chosen .atelierDrops i{animation:drifting 8.8s calc(-.5s * var(--j)) ease-in-out infinite alternate}
 #opening .chosen .vessel{--from:-65%;--angle:-9deg;animation:riseBottles 1.6s cubic-bezier(.16,.76,.32,1) .14s both;transform-origin:50% 88%}
 #opening .chosen .v1{--from:64%;--angle:8deg;animation-delay:.36s}
 #opening .chosen .gloss{animation:softGlint 1.85s 1.31s ease-out both}
@@ -1893,6 +1895,7 @@ body.cinema #top .browse a{display:none}
 #opening .chosen .sceneText h2{animation-delay:.09s}
 #opening .chosen .sceneText p{animation-delay:.16s}
 #opening .chosen .sceneText .ctaPair{animation-delay:.24s}
+#opening .settled .sceneText>*,#opening .settled .vessel{animation:none!important}
 #opening.freeze .chosen *,#opening.freeze .chosen .jar-lid:after{animation-play-state:paused!important}
 #opening .sceneText{width:46%;margin:0 0 2.4em 6%;position:relative}
 #opening .campaignTitle{font:400 min(5.1vw,8.35svh)/1.045 var(--serif);margin:0;letter-spacing:-.043em}
@@ -1968,11 +1971,12 @@ body.cinema #top .browse a{display:none}
 @media(max-width:760px) and (max-height:710px){
  #opening .showcase{--copy:181px;min-height:344px}
  #opening .vignette .sceneText{gap:6px}
+ #opening .ctaPair a{font-size:clamp(.65rem,2.88vw,.8rem)}
  #opening .campaignTitle,#opening .arcapolas .campaignTitle{font-size:min(8vw,4.46svh)}
  #opening .sceneText p{font-size:clamp(.675rem,2.98vw,.8rem);line-height:1.32}
  #opening .sceneText .ctaPair{margin-top:2px}
  #opening .viewLine{min-height:38px}
- #opening .sceneThumb{height:13.6svh}
+ #opening .sceneThumb{height:13svh}
  #opening .showControls{inset:6px auto auto 6px}
 }
 @media(max-width:359px){
@@ -2071,7 +2075,7 @@ const families=[
  {id:'hajapolas',line:'FibrePlex · Kötéserősítő hajápolás',head:'Könnyű kifésülés,<br><em>selymes ragyogás.</em>',note:'A keratinos sampon az igénybe vett hajszálakat ápolja. Az argánolajos balzsammal könnyebb a kifésülés.',action:'Megnézem a FibrePlex duót',more:'Összes hajápoló',target:'#webshop/hajapolas',name:'FibrePlex',key:'p5241',ingredients:[51,42,48],extra:'Ha a hajad festés vagy hőformázás után szárazzá vált, kezdd a hajmosást a keratinos FibrePlex samponnal. A hajhosszra és a végekre simíts argán- és jojobaolajos balzsamot, hogy a fésű könnyebben sikljon végig a tincseiden.'}
 ];
 const familyRoutes=['arcapolas','testapolas','hajapolas','csomagok'];
-const familyNav=familyRoutes.map(c=>`<a href="${category(c)}">${c==='csomagok'?'Csomagajánlatok':shelves[c]}</a>`).join('');
+const familyNav=familyRoutes.map(c=>`<a href="${category(c)}">${c==='csomagok'?'Csomagajánlatok':shelves[c]}</a>`).join('')+'<a class="whyBrand" href="#miert">Miért BioContour?</a>';
 const hairline=`<svg viewBox="0 0 32 14" width="32" height="14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 7h30m-6-6 6 6-6 6"/></svg>`;
 const familyArt=i=>i?`<span class="ritualArt ${families[i].id}"></span>`:`<img class="faceArt" src="${img('dayface')}" alt="">`;
 function strands(i){
@@ -2083,7 +2087,7 @@ function stillLife(i){
  const pack=i?bottles.map((k,n)=>`<span class="vessel v${n}"><span class="cast"></span><span class="packPhoto"><img src="${img(k)}" alt="" decoding="async" fetchpriority="low"><span class="gloss"></span></span></span>`).join(''):`<span class="cast"></span><span class="miniJar">${jarFilm()}</span>`;
  const lens=i===0?`<img alt="" src="${img('swipe')}" fetchpriority="high">`:i===1?'<span class="pearlOil"></span>':'<span class="tresses"></span>';
  return `<span class="stillLife" aria-hidden="true"><span class="setting">${lens}</span><span class="sun"></span>
- <span class="dew">${[0,1,2,3,4,5].map(n=>`<i style="--j:${n}"></i>`).join('')}</span>
+ <span class="atelierDrops">${[0,1,2,3,4,5].map(n=>`<i style="--j:${n}"></i>`).join('')}</span>
  <span class="portraitPack"><span class="plinth"><span class="bevel"></span></span>${pack}</span></span>`;
 }
 function opening(){
@@ -2108,9 +2112,9 @@ function miniShop(id,eyebrow,title,items,cat,cta){
 }
 function sharedMission(){
  return `<section class="origin" id="miert"><div class="originPhoto"><img loading="lazy" src="${img('goldenLaboratory')}" alt="Acmella-virágok, aranyszínű szérumcsepp és krém"></div>
- <div class="originText">${label('Miért BioContour?')}<h2>A luxus és a <em>professzionális ápolás</em> találkozása</h2>
- <p class="credo">A székesfehérvári szalonunkban a vendégeink gyakran kérdezték, hogyan őrizhetnék meg otthon is a kezelések után érzett feszességet és puhaságot.</p>
- <p>Ebből a kérdésből született a BioContour. A szalonban szerzett tapasztalatainkat vegyészmérnöki és bőrgyógyászati szakértelemmel ötvözzük. A formuláinkban minden hatóanyagnak megvan a maga feladata, a mimikai ráncokat célzó peptidektől a hajszálakat ápoló keratinig.</p>
+ <div class="originText">${label('Miért BioContour?')}<h2>A luxus és a <em>professzionális lifting</em> találkozása</h2>
+ <p class="credo">Hogyan maradhat a bőröm két kezelés között is ilyen puha és feszes? A székesfehérvári szalonunkban újra és újra hallottuk ezt a kérdést.</p>
+ <p>A BioContournál a szalonban szerzett tapasztalatainkat vegyészmérnöki és bőrgyógyászati szakértelemmel ötvözzük. Így született meg a saját fejlesztésű ProBTX lifting komplex is. A nappali krémben négyféle peptidet, Acmella-virágkivonatot és kétféle hialuronsavat társítottunk a simább, feszesebb bőrért.</p>
  <div class="experts">${team.filter(([id])=>id==='eniko'||id==='ildiko').map(([id,name,role])=>`<a href="#rolunk"><img loading="lazy" src="${img(id)}" alt=""><span><strong>${name}</strong>${role}</span></a>`).join('')}</div>
  <div class="foundLinks">${jump('#rolunk','A BioContour története')}${jump('#vizsgalat','A peptidek vizsgálati eredményei')}</div></div></section>`;
 }
@@ -2940,6 +2944,7 @@ function mountReel(){
  function choose(p){
   r.pos=(p+takes.length)%takes.length;r.ms=0;r.last=0;root.dataset.family=r.pos;
   takes.forEach((take,i)=>{
+   take.classList.toggle('settled',i===r.pos&&r.paused);
    take.classList.toggle('chosen',i===r.pos);
    take.inert=i!==r.pos;
    take.setAttribute('aria-hidden',String(i!==r.pos));
@@ -2962,6 +2967,7 @@ function mountReel(){
   cancelAnimationFrame(r.raf);
   r.last=0;r.visible=r.inside&&!document.hidden&&!dialog.open;
   const running=r.visible&&!r.paused;
+  if(r.paused)takes[r.pos].classList.add('settled');
   root.classList.toggle('freeze',!running);
   control.innerHTML=ic(r.paused?'play':'pause',15);
   control.setAttribute('aria-label',r.paused?'Lejátszás':'Szünet');
